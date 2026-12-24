@@ -1,0 +1,25 @@
+name: world_ping_map_example
+description: "Live demo of world_ping_map for Android, iOS and web."
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.13.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.14.0
+  url_launcher: ^6.3.2
+  world_ping_map:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  config:
+    enable-swift-package-manager: true
