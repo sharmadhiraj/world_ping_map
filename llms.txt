@@ -1,0 +1,47 @@
+# world_ping_map
+
+> Flutter widget that shows live animated pings on a dotted or solid world map, offline, with no API key and no dependencies.
+
+## When to use
+
+- Use it when a Flutter app needs a world map of live events (users, orders, servers, visitors) by latitude and longitude or by country code.
+- Not for: street maps, map tiles, routing, country borders or tapping countries.
+
+## Facts
+
+- Install: `flutter pub add world_ping_map`
+- Import: `import 'package:world_ping_map/world_ping_map.dart';`
+- Needs Flutter 3.32 or newer. Pure Dart, runs on Android, iOS, web, macOS, Windows and Linux.
+- About 30 KB of Natural Earth map data in the package. No network, assets or permissions.
+- Default colors follow the light or dark theme. An idle map draws nothing.
+
+## API
+
+- `WorldPingMap({controller, pings, markers, background, style, region, fit, interactive, maxZoom, onPingTap, onTap, semanticLabel})`: the map. Fills its parent, or takes its natural height in a list.
+- `PingController({maxPings = 200})`: `ping(lat, lng, {color, size, label, from, duration, data})`, `pingCountry(code, {...})` returns false for unknown codes, `add(Ping)`, `clear()`. Needs no dispose.
+- `Ping(lat, lng, {color, size, label, from, pulse, duration, data})` and `Ping.country(code, {...})`, which throws for unknown codes. `from` is a `(lat, lng)` record and draws an arc.
+- `MapMarker(lat, lng, {child, alignment})`: any widget on the map.
+- `MapRegion.world`, `africa`, `asia`, `europe`, `northAmerica`, `southAmerica`, `oceania`, or `MapRegion({south, west, north, east})`.
+- `PingMapStyle({land, landColor, backgroundColor, dotSpacing, dotSize, coastColor, coastWidth, pingColor, pingSize, rippleSize, rippleDuration, arcWidth, labelStyle, pingPainter})`.
+- `LandStyle.dots`, `LandStyle.solid`, `LandStyle.none`.
+- `PingPainter` is `void Function(Canvas canvas, PingFrame frame)`. `frame.paintDefault(canvas)` draws the default ping.
+- `countryLocation(code)`: `(lat, lng)` of an ISO 3166-1 alpha-2 code, or null.
+
+## Example
+
+```dart
+final controller = PingController();
+
+WorldPingMap(controller: controller);
+
+controller.ping(27.7, 85.3);
+controller.pingCountry("NP");
+controller.ping(27.7, 85.3, from: (51.5, -0.1));
+```
+
+## Links
+
+- [Live demo](https://sharmadhiraj.github.io/world_ping_map/)
+- [README](https://github.com/sharmadhiraj/world_ping_map/blob/main/README.md)
+- [Changelog](https://github.com/sharmadhiraj/world_ping_map/blob/main/CHANGELOG.md)
+- [Example app](https://github.com/sharmadhiraj/world_ping_map/tree/main/example)
