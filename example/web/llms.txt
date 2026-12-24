@@ -41,6 +41,8 @@ controller.ping(27.7, 85.3, from: (51.5, -0.1));
 
 ## Links
 
+- [pub.dev](https://pub.dev/packages/world_ping_map)
+- [API docs](https://pub.dev/documentation/world_ping_map/latest/)
 - [Live demo](https://sharmadhiraj.github.io/world_ping_map/)
 - [README](https://github.com/sharmadhiraj/world_ping_map/blob/main/README.md)
 - [Changelog](https://github.com/sharmadhiraj/world_ping_map/blob/main/CHANGELOG.md)

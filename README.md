@@ -1,10 +1,13 @@
 # world_ping_map
 
+[![pub package](https://img.shields.io/pub/v/world_ping_map.svg)](https://pub.dev/packages/world_ping_map)
+[![CI](https://github.com/sharmadhiraj/world_ping_map/actions/workflows/ci.yml/badge.svg)](https://github.com/sharmadhiraj/world_ping_map/actions/workflows/ci.yml)
+
 A light world map widget for Flutter with live animated pings. Works offline, with no API key and no dependencies.
 
 ![Live pings and arcs on a dotted world map](https://raw.githubusercontent.com/sharmadhiraj/world_ping_map/main/screenshots/demo.gif)
 
-**[Live demo](https://sharmadhiraj.github.io/world_ping_map/)**
+**[Live demo](https://sharmadhiraj.github.io/world_ping_map/)** · **[pub.dev](https://pub.dev/packages/world_ping_map)**
 
 Use it to show live users, orders, server status, or where anything is happening.
 
