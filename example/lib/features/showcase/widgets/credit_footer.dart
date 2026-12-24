@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 const _links = <String, String>{
+  "Get it on pub.dev": "https://pub.dev/packages/world_ping_map",
   "Source on GitHub": "https://github.com/sharmadhiraj/world_ping_map",
   "Made by Dhiraj Sharma": "https://sharmadhiraj.com/",
 };
