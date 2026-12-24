@@ -130,3 +130,8 @@ Map data from [Natural Earth](https://www.naturalearthdata.com), public domain.
 ## License
 
 [MIT](LICENSE)
+
+---
+
+Built by [Dhiraj Sharma](https://sharmadhiraj.com/), a mobile developer now exploring AI. Let's connect on
+[LinkedIn](https://www.linkedin.com/in/dhiraj-sharma-84b7ba138/).
